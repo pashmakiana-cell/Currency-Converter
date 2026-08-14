@@ -8,6 +8,16 @@ solution.src.main, and displays the result with Streamlit widgets.
 
 import streamlit as st
 import requests
+import sys
+from pathlib import Path
+
+# Add project root to Python path
+ROOT_DIR = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(ROOT_DIR))
+
+import streamlit as st
+import requests
+
 from solution.src.main import get_exchange_rate, convert_currency
 
 st.title(":dollar: Currency Converter")
