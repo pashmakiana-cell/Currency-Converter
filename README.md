@@ -7,6 +7,16 @@ A simple tool that converts an amount from one currency to another using live ex
 
 Both versions use the [Frankfurter API](https://www.frankfurter.app/), a free service that does not require an API key.
 
+## 🚀 Live Demo
+
+Try the Currency Converter online:
+
+👉 [Currency Converter](https://pashmakiana-currency-converter.streamlit.app/)
+
+The application allows you to enter an amount, select a source currency and a target currency, and get the converted amount using current exchange rates.
+
+> **Note:** Exchange rates are retrieved from the Frankfurter API. If the API is temporarily unavailable or slow, the application may not be able to load the currency list or exchange rates.
+
 ## 📁 Project Structure
 
 ```
