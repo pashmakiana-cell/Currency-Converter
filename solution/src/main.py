@@ -40,7 +40,7 @@ def get_exchange_rate(base_currency, target_currency):
     params = {"from": base_currency, "to": target_currency}
 
     try:
-        response = requests.get(BASE_API_URL, params=params, timeout=10)
+        response = requests.get(BASE_API_URL, params=params, timeout=30)
         response.raise_for_status()
     except requests.exceptions.RequestException as e:
         raise ConnectionError(f"Failed to reach the exchange rate API: {e}")
